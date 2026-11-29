@@ -4,7 +4,7 @@
 database for metrics, events, and IoT data, with the web UI, Flux, and
 InfluxQL.
 
-Single instance with persistence on a volume. InfluxDB 2 — not the 3.x line.
+Single instance with persistence on a volume. InfluxDB 2.
 
 > [!TIP]
 > Found a problem, or have an idea for this template?
