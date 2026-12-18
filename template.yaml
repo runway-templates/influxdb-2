@@ -4,7 +4,7 @@ kind: Template
 
 metadata:
   name: influxdb-2
-  version: 0.2.0
+  version: 0.3.0
   displayName: InfluxDB 2
   description: |
     Time series database for metrics, events, and IoT data. InfluxDB 2 with
@@ -22,12 +22,11 @@ metadata:
 inputs:
   image_tag:
     type: string
-    default: "2.9-alpine"
-    enum: ["2.9-alpine", "2.9", "2.8-alpine", "2.8"]
+    default: "2.10"
+    enum: ["2.10", "2.9-alpine", "2.9", "2.8-alpine", "2.8"]
     description: |
-      InfluxDB version. 2.9 is current, 2.8 is the previous release. Minor
-      upgrades migrate the data in place; a downgrade needs a backup and
-      restore.
+      InfluxDB version. Minor upgrades migrate the data in place; a downgrade
+      needs a backup and restore.
 
   organization:
     type: string
