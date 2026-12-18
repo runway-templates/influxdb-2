@@ -33,7 +33,7 @@ runway app show --app=my-influxdb-2
 
 | Input | Default | Notes |
 | --- | --- | --- |
-| `image_tag` | `2.9-alpine` | 2.9 current, 2.8 previous release |
+| `image_tag` | `2.10` | 2.10 current, 2.9 previous release |
 | `organization` | `app` | Created on first start |
 | `bucket` | `app` | Created on first start |
 | `retention` | `0` | e.g. `30d`, `12w`; `0` keeps data forever. First start only |
